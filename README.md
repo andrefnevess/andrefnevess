@@ -42,9 +42,9 @@ Estudante de **Engenharia de Software (UNDB, 4º período)** em São Luís – M
 const andre = {
   base: "São Luís, MA 🇧🇷",
   curso: "Eng. de Software @ UNDB",
-  papeis: ["PO", "Scrum Master", "UI/UX", "Front-end"],
-  metodos: ["Scrum", "Kanban", "ITIL 4"],
-  stack: ["HTML", "CSS", "JS", "SQL", "Python"],
+  papeis: ["PO", "Tech Lead", "Scrum Master", "UI/UX", "Front-end"],
+  metodos: ["Scrum", "Kanban", "Scrumban", "ITIL 4"],
+  stack: ["HTML", "CSS", "JS", "TypeScript", "React", "SQL", "Python"],
   idiomas: ["PT", "ES", "EN (evoluindo)"],
   cor: "#1B7F5A" // 
 };
@@ -53,6 +53,45 @@ const andre = {
 </td>
 </tr>
 </table>
+
+## ⭐ Projeto em destaque — Operix
+
+<table>
+<tr>
+<td>
+
+### 🛠️ [Operix — Gestão de Manutenção Empresarial](https://github.com/andrefnevess/operix_gestao_de_manutencao_empresarial)
+
+Sistema web para planejar, executar e acompanhar manutenções em empresas: **equipamentos, chamados, ordens de serviço, manutenção preventiva e indicadores**, com histórico completo de cada intervenção.
+
+Projeto da disciplina de **Programação Orientada a Objetos (UNDB)**, desenvolvido por uma equipe de 6 pessoas, em que atuei como **Tech Lead e Product Owner**.
+
+**O que entregamos**
+- ✅ 8 histórias de usuário (UH01–UH08): autenticação, perfis, equipamentos, chamados, OS, preventiva, histórico e painel gerencial
+- ✅ Modelo de domínio orientado a objetos, arquitetura em 3 camadas e decisões técnicas registradas (ADRs)
+- ✅ **73 testes automatizados** (50 de API + 23 de domínio) rodando no pipeline de CI
+- ✅ Ambiente completo com Docker e CI/CD no GitHub Actions
+- ✅ Gestão com Scrumban: backlog, sprints, atas, roadmap e Termo de Encerramento
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white">
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+<a href="https://github.com/andrefnevess/operix_gestao_de_manutencao_empresarial"><img src="https://img.shields.io/badge/Ver_repositório_→-1B7F5A?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório"></a>
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B3D2E,50:4CD39A,100:0B3D2E" />
 
 ## 🧭 Como eu contribuo em um projeto
 
@@ -64,8 +103,8 @@ const andre = {
   </tr>
   <tr valign="top">
     <td>
-      🟢 PO e Scrum Master em projetos multidisciplinares<br>
-      🟢 Scrum, Kanban, OKRs<br>
+      🟢 PO, Tech Lead e Scrum Master em projetos multidisciplinares<br>
+      🟢 Scrum, Kanban, Scrumban, OKRs<br>
       🟢 Processos AS IS / TO BE, SIPOC, VSM<br>
       🟢 ITIL 4 · COBIT · PMBOK<br>
       🟢 Liderei equipe no <b>F1 in Schools</b>
@@ -78,7 +117,7 @@ const andre = {
       🟢 Acessibilidade e clareza
     </td>
     <td>
-      🟢 HTML, CSS e JavaScript<br>
+      🟢 HTML, CSS, JavaScript, TypeScript e React<br>
       🟢 Layouts responsivos<br>
       🟢 Deploy contínuo na Vercel<br>
       🟢 Interatividade e animações<br>
@@ -93,6 +132,8 @@ const andre = {
 
 | Projeto | O que é | Demo |
 |:--|:--|:--:|
+| 🆕 🏝️ **[Vitrine Ilha](https://github.com/andrefnevess/vitrine-ilha)** | Catálogo web de pequenos negócios de São Luís, com busca, filtros por categoria e bairro e cadastro com ViaCEP (React + TypeScript) | — |
+| 🆕 🎵 **[EcoMusic](https://github.com/andrefnevess/EcoMusic)** | Player de música que sincroniza letra e áudio em tempo real, com controles próprios | [![Ver](https://img.shields.io/badge/▶_Abrir-1B7F5A?style=flat-square)](https://ecomusic.vercel.app) |
 | 🌿 **[Fokus – Natureza](https://github.com/andrefnevess/fokus)** | App de produtividade (Pomodoro) redesenhado com identidade visual inspirada na natureza | [![Ver](https://img.shields.io/badge/▶_Abrir-1B7F5A?style=flat-square)](https://fokus-lemon-gamma.vercel.app) |
 | ♻️ **[EcoConverter](https://github.com/andrefnevess/EcoConverter)** | Conversor multiuso com design moderno e responsivo | [![Ver](https://img.shields.io/badge/▶_Abrir-1B7F5A?style=flat-square)](https://ecoconverter.vercel.app) |
 | 🧮 **[EcoCalc](https://github.com/andrefnevess/ecocalc)** | Calculadora com interface própria | [![Ver](https://img.shields.io/badge/▶_Abrir-1B7F5A?style=flat-square)](https://calculadoraan.vercel.app/) |
